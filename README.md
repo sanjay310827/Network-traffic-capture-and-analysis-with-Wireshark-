@@ -35,7 +35,14 @@ Start the capture, apply filters (like http, tcp, ip.addr == x.x.x.x) to analyze
 Wireshark Packet Capture and Filter Usage
 
 ## OUTPUT:
-Captured Packets with Protocol Analysis and Detailed Packet Info
+
+<img width="1919" height="1017" alt="image" src="https://github.com/user-attachments/assets/e5a083d3-8317-445e-b4a4-9e1d007fe7ae" />
+
+<img width="1917" height="1017" alt="image" src="https://github.com/user-attachments/assets/77fa14c8-74f8-4fa3-ba33-5d7e0448789d" />
+
+<img width="1919" height="1016" alt="image" src="https://github.com/user-attachments/assets/d6aea440-2d06-4c65-938a-c094d3e0af8a" />
+
+<img width="1915" height="1026" alt="image" src="https://github.com/user-attachments/assets/cf6cc2e6-f327-47bb-8289-c14f3a75abf7" />
 
 ## RESULT:
 Network traffic was successfully captured and analyzed using Wireshark.
